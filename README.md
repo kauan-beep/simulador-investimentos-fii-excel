@@ -63,10 +63,11 @@ Os percentuais cadastrados na aba **`Base_Perfis`** são **fictícios e exclusiv
 
 ## 6. Demonstração da Ferramenta
 
-Abaixo está a comparação da mesma simulação aplicada a dois perfis diferentes de investidor:
-
+Abaixo está a comparação da mesma simulação aplicada a dois perfis diferentes de investidor
 ### Perfil Conservador
-![Simulação no Perfil Conservador](prints/simulacao-perfil-conservador.png)
+
+![Simulação no Perfil Conservador](simulacao-perfil-conservador.png)
 
 ### Perfil Arrojado
-![Simulação no Perfil Arrojado](prints/simulacao-perfil-arrojado.png)
+![Simulação no Perfil Arrojado](simulacao-perfil-arrojado.png)
+
